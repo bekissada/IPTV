@@ -20,18 +20,26 @@ https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/chun
 #EXTINF:-1,Thai PBS
 https://thaipbs-ophctt.cdn.byteark.com/live/playlist_1080p/index.m3u8
 #EXTINF:-1,[Clean Feed] Thai PBS 1
-https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera1/1080p/index.m3u8
+https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera1/index.m3u8
 #EXTINF:-1,[Clean Feed] Thai PBS 2
-https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera2/1080p/index.m3u8
+https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera2/index.m3u8
 #EXTINF:-1,[Clean Feed] Thai PBS 3
-https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera3/1080p/index.m3u8
+https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera3/index.m3u8
 #EXTINF:-1,[Clean Feed] Thai PBS 4
-https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera4/1080p/index.m3u8
-#EXTINF:-1,[Clean Feed] Thai PBS 5
+https://thaipbs-qsps6r.cdn.byteark.com/fleetstream/camera4/index.m3u8
+#EXTINF:-1,[Clean Feed] vipa 1
+https://vipa-oqjr7o.cdn.byteark.com/fleetstream/camera1/index.m3u8
+#EXTINF:-1,[Clean Feed] vipa 2
+https://vipa-oqjr7o.cdn.byteark.com/fleetstream/camera2/index.m3u8
+#EXTINF:-1,[Clean Feed] vipa 3
+https://vipa-oqjr7o.cdn.byteark.com/fleetstream/camera3/index.m3u8
+#EXTINF:-1,[Clean Feed] vipa 4
+https://vipa-oqjr7o.cdn.byteark.com/fleetstream/camera4/index.m3u8
+#EXTINF:-1,[Clean Feed] vipa 5
 https://vipa-6pyvnr.cdn.byteark.com/fleetstream/vipa/1080p/index.m3u8
-#EXTINF:-1,[Clean Feed] Thai PBS 6
+#EXTINF:-1,[Clean Feed] vipa 6
 https://vipa-6pyvnr.cdn.byteark.com/fleetstream/vipa1/1080p/index.m3u8
-#EXTINF:-1,[Clean Feed] Thai PBS 7
+#EXTINF:-1,[Clean Feed] vipa 7
 https://vipa-6pyvnr.cdn.byteark.com/fleetstream/vipa2/1080p/index.m3u8
 #EXTINF:-1,TPTV 10
 https://tv-live.tpchannel.org/live/tv.m3u8
